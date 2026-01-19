@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Yoeun Chenghong</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <style>
+      :root {
+        --blue: #2c10d6;
+      }
+      body {
+        font-family: Verdana, sans-serif;
+      }
+      .bg-primary-custom {
+        background-color: var(--blue) !important;
+      }
+      .text-primary-custom {
+        color: var(--blue) !important;
+      }
+      section {
+        padding: 80px 0;
+      }
+      /* nav */
+
+      .navbar-custom {
+        background: transparent !important;
+        transition: all 0.3s ease;
+      }
+
+      .navbar-custom .container {
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        backdrop-filter: blur(10px);
+      }
+
+      .nav-link {
+        transition: color 0.3s ease;
+      }
+
+      .nav-link:hover {
+        color: #007bff !important;
+      }
+
+      /* Skill Card Design */
+      .skill-badge {
+        display: inline-block;
+        padding: 10px 25px;
+        margin: 5px;
+        border: 1px solid #ddd;
+        border-radius: 50px;
+        color: #666;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+      .skill-card {
+        background: #fff;
+        padding: 25px 15px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease;
+        border: 1px solid #f0f0f0;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* The Hover Effect */
+      .skill-card:hover {
+        transform: translateY(-10px); /* Moves card up */
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        border-color: var(
+          --primary-custom
+        ); /* Optional: changes border color on hover */
+      }
+
+      /* Icon Styling */
+      .skill-card i {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+      }
+
+      .skill-card p {
+        font-weight: 600;
+        margin: 0;
+        color: #333;
+        font-size: 0.9rem;
+      }
+
+      /* Soft Skills wide styling */
+      .soft-skill {
+        flex-direction: row;
+        gap: 15px;
+      }
+      .soft-skill i {
+        margin-bottom: 0;
+        font-size: 1.8rem;
+      }
+      .skill-badge:hover {
+        transform: scale(1.1);
+        color: var(--blue);
+      }
+      .project-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+      }
+      .project-card:hover {
+        transform: translateY(-10px);
+      }
+      .btns:hover {
+        transform: scale(1.15);
+        transition: transform 0.3s ease; /* Adds smooth movement */
+      }
+    </style>
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100">
+    <!-- nav bar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div
+        class="container bg-white shadow-sm rounded-4 rounded-4 px-3 py-2 mt-2 mx-auto"
+      >
+        <a class="navbar-brand fw-bold fs-4" href="#">
+          Yoeun Chenghong <span class="text-primary-custom">.</span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0 p-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          style="box-shadow: none"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fs-5 text-center">
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#skill">Skill</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <div class="text-center">
+            <a
+              href="#contact"
+              class="text-dark text-decoration-none d-inline-flex align-items-center justify-content-center"
+            >
+              <i class="fa-solid fa-envelope fs-3"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- home section -->
+    <section
+      id="home"
+      class="min-vh-100 d-flex align-items-center justify-content-center text-center bg-light"
+    >
+      <div class="container">
+        <img
+          src="logo.avif"
+          alt="logo"
+          class="rounded-circle mb-4 border border-4 border-primary"
+          style="width: 150px; height: 150px; object-fit: cover"
+        />
+        <h3 class="display-4 fw-bold">-- Welcome --</h3>
+        <span class="fs-2 italic fw-bold" style="display: inline"
+          >My Website,</span
+        >
+        <p class="lead fs-3 text-secondary" style="display: inline">
+          Showcasing my modern, responsive web projects.
+        </p>
+        <div class="mt-4">
+          <a
+            href="https://github.com/yoeun-chenghong"
+            target="_blank"
+            class="text-dark fs-1 mx-3"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a href="https://x.com/" target="_blank" class="text-dark fs-1 mx-3"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            class="text-dark fs-1 mx-3"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- about  section -->
+    <section id="about" class="bg-light">
+      <div class="container">
+        <h1 class="text-center mb-5 fw-bold display-5">
+          <span class="text-primary-custom"> About Me</span> .
+        </h1>
+        <div class="row align-items-center flex-column-reverse flex-lg-row">
+          <div class="col-lg-7 text-center text-lg-start">
+            <h3 class="fw-bold fs-2">Hello, I'm Chenghong👋</h3>
+            <p class="lead text-muted my-4">
+              I am a third-year Computer Science student at the Royal University
+              of Phnom Penh (RUPP), passionate about web development and eager
+              to gain practical experience.
+            </p>
+            <div
+              class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2"
+            >
+              <a href="#contact" class="btn btn-outline-primary px-4"
+                ><i class="fas fa-envelope me-2"></i>Contact</a
+              >
+              <a
+                href="https://www.instagram.com/yoeuncheng__hong/"
+                target="_blank"
+                class="btn btn-outline-primary px-4"
+                ><i class="fa-brands fa-instagram me-2"></i>Instagram</a
+              >
+              <a
+                href="https://www.facebook.com/Chenghong.yoeun"
+                target="_blank"
+                class="btn btn-outline-primary px-4"
+                ><i class="fab fa-facebook me-2"></i>Facebook</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-5 text-center mb-4 mb-lg-0">
+            <img
+              src="PIC.jpg"
+              alt="Profile"
+              class="img-fluid rounded-circle shadow-lg"
+              style="max-width: 300px"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skill" class="py-5 bg-light">
+      <div class="container text-center">
+        <h1 class="mb-5 fw-bold display-5">
+          <span class="text-primary-custom">My Skills</span> .
+        </h1>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="skill-card" data-bs-toggle="tooltip">
+              <i class="fa-brands fa-html5" style="color: #fd7e14"></i>
+              <p>HTML</p>
+              <span class="small text-secondary px-2 py-1 rounded">60%</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="skill-card" data-bs-toggle="tooltip">
+              <i class="fa-brands fa-css3-alt text-primary"></i>
+              <p>CSS</p>
+              <span class="small text-secondary px-2 py-1 rounded">60%</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="skill-card" data-bs-toggle="tooltip">
+              <i class="fa-brands fa-bootstrap" style="color: #6f42c1"></i>
+              <p>bootstrap</p>
+              <span class="small text-secondary px-2 py-1 rounded">50%</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="skill-card" data-bs-toggle="tooltip">
+              <i class="fa-solid fa-database text-info"></i>
+              <p>SQL</p>
+              <span class="small text-secondary px-2 py-1 rounded">30%</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="skill-card" data-bs-toggle="tooltip">
+              <i class="fa-brands fa-java text-danger"></i>
+              <p>Java</p>
+              <span class="small text-secondary px-2 py-1 rounded">40%</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="skill-card" data-bs-toggle="tooltip">
+              <i class="fa-solid fa-code text-secondary"></i>
+              <p>C/C++</p>
+              <span class="small text-secondary px-2 py-1 rounded">60%</span>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="skill-card soft-skill" data-bs-toggle="tooltip">
+              <i class="fa-solid fa-comments text-primary-custom"></i>
+              <p>Strong Communication</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="skill-card soft-skill" data-bs-toggle="tooltip">
+              <i class="fa-solid fa-users-gear text-primary-custom"></i>
+              <p>Leadership</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- project section -->
+    <section id="projects" class="bg-light">
+      <div class="container text-center">
+        <h1 class="mb-5 fw-bold display-5">
+          <span class="text-primary-custom">Projects</span> .
+        </h1>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 project-card p-4">
+              <i class="fas fa-laptop-code fs-1 text-primary-custom mb-3"></i>
+              <h3>Portfolio</h3>
+              <p class="text-muted">Responsive portfolio using HTML & CSS</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 project-card p-4">
+              <i class="fas fa-mobile-alt fs-1 text-primary-custom mb-3"></i>
+              <h3>Responsive</h3>
+              <p class="text-muted">Mobile</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contact" class="bg-light">
+      <div class="container">
+        <h1 class="text-center mb-5 fw-bold display-5">
+          <span class="text-primary-custom">Contact Me</span> .
+        </h1>
+        <p class="text-center mb-4 fs-6">
+          Contact
+          <a href="yoeunchenghong@gmail.com " target="_blank"
+            >yoeunchenghong@gmail.com</a
+          >
+          for free .
+        </p>
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6">
+            <form class="bg-white p-4 shadow rounded border">
+              <div class="mb-3">
+                <input
+                  type="email"
+                  class="form-control form-control-lg"
+                  placeholder="Your Email"
+                />
+              </div>
+              <div class="mb-3">
+                <textarea
+                  class="form-control form-control-lg"
+                  rows="5"
+                  placeholder="Your Message"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btns btn bg-primary-custom text-white w-auto py-1 rounded-pill"
+              >
+                <i class="fa-solid fa-paper-plane me-2"></i> Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="py-4 text-center border-top">
+      <div class="container">
+        <p class="fs-5">
+          By
+          <span class="text-primary-custom fw-bold">Mr. Yoeun Chenghong</span>
+        </p>
+        <p class="text-muted small">
+          Assignment Semester 1 || Frontend HTML & CSS Frameworks || 2026
+        </p>
+      </div>
+    </footer>
+    <!-- script  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
